@@ -1,0 +1,5 @@
+{
+  "name": "RAW_CUTS",
+  "description": "A brutalist, no-nonsense movie review and recommendation engine powered by Gemini.",
+  "requestFramePermissions": []
+}

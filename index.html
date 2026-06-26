@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>RAW_CUTS // MOVIES</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              mono: ['"Courier New"', 'Courier', 'monospace'],
+            },
+            colors: {
+              'brutal-black': '#0a0a0a',
+              'brutal-white': '#f5f5f5',
+              'brutal-red': '#ff2a00',
+              'brutal-gray': '#a0a0a0',
+            },
+            boxShadow: {
+              'brutal': '6px 6px 0px 0px #0a0a0a',
+              'brutal-hover': '3px 3px 0px 0px #0a0a0a',
+              'brutal-sm': '4px 4px 0px 0px #0a0a0a',
+            }
+          },
+        },
+      }
+    </script>
+    <style>
+      body {
+        background-color: #f5f5f5;
+        color: #0a0a0a;
+      }
+      /* Custom scrollbar for extra grit */
+      ::-webkit-scrollbar {
+        width: 12px;
+      }
+      ::-webkit-scrollbar-track {
+        background: #f5f5f5;
+        border-left: 2px solid #0a0a0a;
+      }
+      ::-webkit-scrollbar-thumb {
+        background: #0a0a0a;
+      }
+      ::-webkit-scrollbar-thumb:hover {
+        background: #ff2a00;
+      }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "react/": "https://aistudiocdn.com/react@^19.2.0/",
+    "react": "https://aistudiocdn.com/react@^19.2.0",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/",
+    "@google/genai": "https://aistudiocdn.com/@google/genai@^1.30.0"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+  <body>
+    <div id="root"></div>
+  <script type="module" src="/index.tsx"></script>
+</body>
+</html>
